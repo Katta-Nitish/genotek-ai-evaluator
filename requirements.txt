@@ -1,0 +1,5 @@
+llama-index-core
+llama-index-llms-ollama
+pydantic
+sentence-transformers
+scikit-learn
